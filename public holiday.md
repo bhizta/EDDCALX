@@ -1,6 +1,8 @@
-# Hari Libur Nasional Indonesia
+# Public Holidays
 
 ## Desember 2026
+
+### Indonesia
 
 - 2026-12-25 — Kelahiran Yesus Kristus (Natal), hari libur nasional
 
@@ -8,116 +10,175 @@ Catatan: 2026-12-24 adalah cuti bersama Natal, bukan hari libur nasional.
 
 Sumber: [Sekretariat Negara — SKB 3 Menteri Libur Nasional dan Cuti Bersama 2026](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026)
 
-## Libur Filipina, Desember 2026–Desember 2027
-
-Tanggal berikut mencakup libur reguler (regular holiday), hari khusus nonkerja (special non-working day), dan hari nonkerja khusus tambahan yang ditetapkan dalam Proclamation No. 1427. Hari khusus kerja (special working day) ditandai terpisah, karena bukan hari libur. Tanggal Eid'l Fitr dan Eid'l Adha 2027 belum ditentukan dalam proklamasi ini dan akan diumumkan kemudian.
-
-### Desember 2026
+### Filipina
 
 - 2026-12-25 — Christmas Day (regular holiday)
 
-### 2027
-
-- 2027-01-01 — New Year's Day (regular holiday)
-- 2027-02-06 — Chinese New Year (additional special non-working day)
-- 2027-02-25 — EDSA People Power Revolution Anniversary (special working day, bukan hari libur)
-- 2027-03-25 — Maundy Thursday (regular holiday)
-- 2027-03-26 — Good Friday (regular holiday)
-- 2027-03-27 — Black Saturday (additional special non-working day)
-- 2027-04-09 — Araw ng Kagitingan (regular holiday)
-- 2027-05-01 — Labor Day (regular holiday)
-- 2027-06-12 — Independence Day (regular holiday)
-- 2027-08-21 — Ninoy Aquino Day (special non-working day)
-- 2027-08-30 — National Heroes Day (regular holiday)
-- 2027-11-01 — All Saints' Day (special non-working day)
-- 2027-11-02 — All Souls' Day (additional special non-working day)
-- 2027-11-30 — Bonifacio Day (regular holiday)
-- 2027-12-08 — Feast of the Immaculate Conception of Mary (special non-working day)
-- 2027-12-24 — Christmas Eve (additional special non-working day)
-- 2027-12-25 — Christmas Day (regular holiday)
-- 2027-12-30 — Rizal Day (regular holiday)
-- 2027-12-31 — Last Day of the Year (special non-working day)
-
-Sumber utama: [Proclamation No. 1427, Supreme Court of the Philippines eLibrary](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/7/102791). Proklamasi menyatakan tanggal Eid'l Fitr dan Eid'l Adha 2027 akan diumumkan terpisah.
-
-## Singapore Public Holidays, December 2026–December 2027
-
-Berikut tanggal libur umum Singapura dalam rentang yang diminta menurut Ministry of Manpower (MOM). Tanggal yang diobservasi sebagai libur pengganti dicantumkan tersendiri.
-
-### December 2026
+### Singapura
 
 - 2026-12-25 — Christmas Day
 
-### 2027
-
-- 2027-01-01 — New Year's Day
-- 2027-02-06 — Chinese New Year, day 1
-- 2027-02-07 — Chinese New Year, day 2 (falls on Sunday)
-- 2027-02-08 — Public holiday in lieu for Chinese New Year
-- 2027-03-10 — Hari Raya Puasa (subject to confirmation)
-- 2027-03-26 — Good Friday
-- 2027-05-01 — Labour Day
-- 2027-05-17 — Hari Raya Haji
-- 2027-05-20 — Vesak Day
-- 2027-08-09 — National Day
-- 2027-10-28 — Deepavali
-- 2027-12-25 — Christmas Day
-
-Sumber: [Ministry of Manpower Singapore — Public Holidays for 2026](https://mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026) dan [Public Holidays for 2027](https://mom.gov.sg/newsroom/press-releases/2026/0618-public-holidays-for-2027). MOM menyatakan 8 Februari 2027 sebagai libur umum; berlaku sebagai pengganti bila hari istirahat pekerja jatuh pada 7 Februari.
-
-## Malaysia Public Holidays, December 2026–December 2027
-
-Daftar ini menggunakan hari kelepasan am Persekutuan Malaysia. Malaysia juga memiliki hari kelepasan negeri; cakupan negeri berbeda-beda dan tidak dimasukkan dalam daftar federal ini. Tanggal bertanda * pada kalender resmi dapat berubah.
-
-### December 2026
+### Malaysia
 
 - 2026-12-25 — Hari Krismas (Christmas Day)
 
-### 2027
+## Public Holidays 2027
 
-- 2027-02-06 — Tahun Baharu Cina (Chinese New Year), hari pertama
-- 2027-02-07 — Tahun Baharu Cina, hari kedua
-- 2027-03-10 — Hari Raya Puasa *
-- 2027-03-11 — Hari Raya Puasa, hari kedua *
-- 2027-05-01 — Hari Pekerja (Labour Day)
-- 2027-05-17 — Hari Raya Qurban *
-- 2027-05-18 — Hari Raya Qurban, hari kedua *
-- 2027-05-20 — Hari Wesak
-- 2027-06-06 — Awal Muharam (Maal Hijrah)
-- 2027-06-07 — Hari Keputeraan Rasmi Yang di-Pertuan Agong
-- 2027-08-15 — Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)
-- 2027-08-31 — Hari Kebangsaan
-- 2027-09-16 — Hari Malaysia
-- 2027-10-28 — Hari Deepavali *
-- 2027-12-25 — Hari Krismas
+Daftar berikut ditranskripsikan dari kalender visual pada `DataCalendar/Knowledge Base.html` (artikel “Calendar 2027”, pembaruan terakhir 2026-12-16). Ini adalah isi yang ditandai pada kalender sumber, bukan validasi terhadap pengumuman resmi tiap pemerintah. Nama dan tanggal dipertahankan sedekat mungkin dengan teks kalender.
 
-Catatan: Hari libur keagamaan bertanda * tertakluk kepada perubahan menurut jadwal resmi. Daftar ini menunjukkan tanggal yang tercantum pada jadwal federal, bukan pengganti hari libur yang mungkin berlaku karena jatuh pada hari istirahat.
+### Indonesia
 
-Sumber: [Bahagian Kabinet, Perlembagaan dan Perhubungan Antara Kerajaan, Jabatan Perdana Menteri — Jadual Hari Kelepasan Am 2026 dan 2027](https://kabinet.gov.my/hari-kelepasan-am) (PDF: [2026](https://kabinet.gov.my/storage/2025/08/HKA-2026.pdf), [2027](https://kabinet.gov.my/storage/2026/08/HKA_2027.pdf)).
-
-## Hari Libur Nasional Indonesia 2027
-
-Berdasarkan SKB 3 Menteri tentang Hari Libur Nasional dan Cuti Bersama Tahun 2027.
-
-- 2027-01-01 — Tahun Baru 2027 Masehi
-- 2027-01-05 — Isra Mikraj Nabi Muhammad saw.
-- 2027-02-06 — Tahun Baru Imlek 2578 Kongzili
-- 2027-03-08 — Hari Suci Nyepi (Tahun Baru Saka 1949)
-- 2027-03-10 — Idulfitri 1448 Hijriah
-- 2027-03-11 — Idulfitri 1448 Hijriah
-- 2027-03-26 — Wafat Yesus Kristus
-- 2027-03-28 — Hari Kebangkitan Yesus Kristus (Paskah)
-- 2027-05-01 — Hari Buruh Internasional
-- 2027-05-06 — Kenaikan Yesus Kristus
-- 2027-05-17 — Iduladha 1448 Hijriah
-- 2027-05-20 — Hari Raya Waisak 2571 BE
+- 2027-01-01 — New Year
+- 2027-01-05 — Isra Mi’raj
+- 2027-02-06 — Chinese New Year
+- 2027-03-09 — Hari Raya Nyepi
+- 2027-03-10 — Hari Raya Idul Fitri
+- 2027-03-11 — Hari Raya Idul Fitri
+- 2027-03-26 — Jumat Agung
+- 2027-05-01 — Hari Buruh
+- 2027-05-06 — Kenaikan Isa Almasih
+- 2027-05-17 — Idul Adha
+- 2027-05-20 — Hari Raya Waisak
 - 2027-06-01 — Hari Lahir Pancasila
-- 2027-06-06 — Tahun Baru Islam 1449 Hijriah
-- 2027-08-15 — Maulid Nabi Muhammad saw.
-- 2027-08-17 — Proklamasi Kemerdekaan
-- 2027-12-25 — Kelahiran Yesus Kristus (Natal)
-- 2027-12-26 — Isra Mikraj Nabi Muhammad saw.
+- 2027-06-06 — Tahun Baru Islam
+- 2027-08-15 — Maulid Nabi Muhammad SAW
+- 2027-08-17 — Hari Kemerdekaan
+- 2027-12-25 — Hari Natal
+- 2027-12-26 — Isra Mi’raj
 
-> Catatan: SKB menyebut 18 hari libur nasional. Halaman resmi yang menjadi sumber daftar ini mencantumkan 17 butir, dengan Idulfitri dihitung sebagai dua tanggal (total 18 tanggal). Tanggal hari raya Islam dapat mengikuti penetapan Menteri Agama.
+### Brasil
 
-Sumber: [Sekretariat Negara — SKB 3 Menteri Libur Nasional dan Cuti Bersama 2027](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027)
+- 2027-01-01 — New Year
+- 2027-02-08 — Carnival
+- 2027-02-09 — Carnival
+- 2027-03-26 — Good Friday
+- 2027-04-21 — Tiradentes Day
+- 2027-05-01 — Labor Day
+- 2027-05-27 — Corpus Christi
+- 2027-09-07 — Independence Day
+- 2027-10-12 — Our Lady of Aparecida’s Day
+- 2027-11-02 — All Souls’ Day
+- 2027-11-15 — Republic Proclamation Day
+- 2027-12-25 — Christmas Day
+
+### Kamboja
+
+- 2027-01-01 — New Year
+- 2027-01-07 — Victory over Genocide Day
+- 2027-03-08 — International Women’s Day
+- 2027-04-14 — Khmer New Year Days
+- 2027-04-15 — Khmer New Year Days
+- 2027-04-16 — Khmer New Year Days
+- 2027-05-01 — Labour Day
+- 2027-05-14 — King Norodom Sihamoni’s Birthday
+- 2027-05-20 — Vesak
+- 2027-06-18 — Queen Mother’s Birthday
+- 2027-09-24 — Constitution Day
+- 2027-10-15 — Commemoration Day of the King’s Father (Norodom Sihanouk)
+- 2027-10-29 — King’s Coronation Day
+- 2027-11-09 — Independence Day
+- 2027-12-29 — Peace Day
+
+### Malaysia dan Brunei
+
+Sumber menyediakan satu kalender gabungan “Malay & Brunei” dan tidak memberi penanda negara pada sebagian besar libur. Karena itu, daftar ini tidak dapat dipisahkan secara andal menjadi dua daftar nasional. Malaysia dapat dikenali pada entri Agong’s Birthday, Merdeka Day, dan Malaysia Day; entri lain dicatat sebagaimana tampil di kalender gabungan.
+
+- 2027-01-01 — New Year (negara tidak dinyatakan)
+- 2027-01-06 — Isra’ Mi’raj (negara tidak dinyatakan)
+- 2027-02-06 — Chinese New Year (negara tidak dinyatakan)
+- 2027-02-07 — Chinese New Year (negara tidak dinyatakan)
+- 2027-03-10 — Hari Raya Aidil Fitri (negara tidak dinyatakan)
+- 2027-03-11 — Hari Raya Aidil Fitri (negara tidak dinyatakan)
+- 2027-05-01 — Labour Day (negara tidak dinyatakan)
+- 2027-05-17 — Hari Raya Aidil Adha (negara tidak dinyatakan)
+- 2027-05-20 — Wesak Day (negara tidak dinyatakan)
+- 2027-06-06 — Awal Muharram (negara tidak dinyatakan)
+- 2027-06-07 — Agong’s Birthday (Malaysia)
+- 2027-08-15 — Prophet Muhammad’s Birthday (negara tidak dinyatakan)
+- 2027-08-31 — Merdeka Day (Malaysia)
+- 2027-09-16 — Malaysia Day (Malaysia)
+- 2027-10-28 — Deepavali (negara tidak dinyatakan)
+- 2027-12-25 — Christmas (negara tidak dinyatakan)
+
+### Filipina
+
+Catatan: kalender bagian Filipina memuat beberapa label yang tampaknya berkaitan dengan negara lain. Semua entri di bawah ditranskripsikan dari sumber, bukan dikoreksi berdasarkan daftar resmi Filipina.
+
+- 2027-01-01 — New Year
+- 2027-02-06 — Chinese New Year
+- 2027-02-27 — EDSA Revolution Anniversary
+- 2027-03-10 — Hari Raya Aidil Fitri
+- 2027-03-11 — Hari Raya Aidil Fitri
+- 2027-05-01 — Labour Day
+- 2027-05-17 — Hari Raya Aidil Adha
+- 2027-05-20 — Wesak Day
+- 2027-06-06 — Awal Muharram
+- 2027-06-07 — Araw ng Birth (teks label kurang jelas)
+- 2027-08-15 — Prophet Muhammad’s Birthday
+- 2027-08-31 — Merdeka Day
+- 2027-09-16 — Malaysia Day
+- 2027-10-28 — Deepavali
+- 2027-12-25 — Christmas
+
+### Singapura
+
+Catatan: sejumlah label dalam kalender Singapura tampaknya bukan hari libur resmi Singapura. Daftar ini mengikuti kalender gambar apa adanya.
+
+- 2027-01-01 — New Year
+- 2027-02-06 — Chinese New Year
+- 2027-02-27 — EDSA Revolution Anniversary
+- 2027-03-10 — Hari Raya Aidilfitri
+- 2027-03-11 — Hari Raya Aidilfitri
+- 2027-05-01 — Labour Day
+- 2027-05-17 — Hari Raya Aidil Adha
+- 2027-05-20 — Wesak Day
+- 2027-06-06 — Awal Muharram
+- 2027-06-07 — Agong’s Birthday
+- 2027-08-15 — Prophet Muhammad’s Birthday
+- 2027-08-31 — Merdeka Day
+- 2027-09-16 — Malaysia Day
+- 2027-10-28 — Deepavali
+- 2027-12-25 — Christmas
+
+### Taiwan
+
+- 2027-01-01 — New Year
+- 2027-02-05 — Chinese New Year’s Eve
+- 2027-02-06 — Chinese New Year
+- 2027-03-01 — Peace Memorial Day
+- 2027-04-05 — Children’s Day & Tomb Sweeping Day
+- 2027-04-30 — Labour Day (tanggal ditulis sesuai kalender sumber)
+- 2027-06-09 — Dragon Boat Festival
+- 2027-09-15 — Mid-Autumn Festival
+- 2027-10-11 — National Day
+
+### Thailand
+
+- 2027-01-01 — New Year
+- 2027-02-22 — Makha Bucha Day
+- 2027-04-06 — Chakri Day
+- 2027-04-13 — Songkran Festival
+- 2027-04-14 — Songkran Festival
+- 2027-04-15 — Songkran Festival
+- 2027-05-03 — Labour Day
+- 2027-05-04 — Coronation Day
+- 2027-05-20 — Vesak Day
+- 2027-06-03 — Queen Suthida’s Birthday
+- 2027-07-18 — Asalha Puja
+- 2027-07-19 — Asalha Puja
+- 2027-08-12 — H.M. Queen Sirikit Birthday
+- 2027-10-13 — King Bhumibol Memorial Day
+- 2027-10-25 — Chulalongkorn Memorial Day
+- 2027-12-06 — Father’s Day & King Bhumibol’s Birthday
+- 2027-12-10 — Constitution Day
+- 2027-12-31 — New Year’s Eve
+
+### Vietnam
+
+- 2027-01-01 — New Year
+- 2027-02-05 — Vietnamese New Year’s Eve
+- 2027-02-07 — Tết Nguyên Đán
+- 2027-04-16 — Hung Kings’ Festival
+- 2027-04-30 — Reunification Day
+- 2027-05-03 — International Labor Day
+- 2027-09-02 — National Day

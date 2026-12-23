@@ -14,8 +14,6 @@ def is_workday(day: date, country: str) -> bool:
         date.fromisoformat(item["date"])
         for item in DATA["holidays"]
         if item["country"] == country
-        and item["type"] != "special_working_day"
-        and item["status"] != "date_not_yet_declared"
     }
     return day not in holidays
 
@@ -80,15 +78,25 @@ class PickupServiceTests(unittest.TestCase):
     def test_malaysia_fbs_calendar_and_standard_workdays(self):
         pickup = date(2027, 1, 4)
         self.assertEqual(service_date(pickup, "Malaysia", 7, "calendar"), date(2027, 1, 11))
-        self.assertEqual(service_date(pickup, "Malaysia", 25, "workday"), date(2027, 2, 8))
+        self.assertEqual(service_date(pickup, "Malaysia", 25, "workday"), date(2027, 2, 9))
 
     def test_singapore_standard_and_doorstep_workdays(self):
         pickup = date(2027, 1, 4)
-        self.assertEqual(service_date(pickup, "Singapore", 25, "workday"), date(2027, 2, 9))
+        self.assertEqual(service_date(pickup, "Singapore", 25, "workday"), date(2027, 2, 8))
         self.assertEqual(service_date(pickup, "Singapore", 10, "workday"), date(2027, 1, 18))
 
-    def test_philippines_special_working_day_is_not_excluded(self):
+    def test_all_entered_philippines_2027_dates_are_holidays(self):
+        dates = {
+            date.fromisoformat(item["date"])
+            for item in DATA["holidays"]
+            if item["country"] == "Philippines" and item["date"].startswith("2027-")
+        }
+        self.assertEqual(len(dates), 18)
+        self.assertTrue(all(not is_workday(day, "Philippines") for day in dates if day.weekday() < 5))
+
+    def test_philippines_date_not_in_input_is_not_added_as_holiday(self):
         self.assertTrue(is_workday(date(2027, 2, 25), "Philippines"))
+        self.assertTrue(is_workday(date(2027, 2, 26), "Philippines"))
 
 
 if __name__ == "__main__":

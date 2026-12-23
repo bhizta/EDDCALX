@@ -88,20 +88,13 @@
       }
       function iso(date){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`}
       function shift(date,days){const result=new Date(date);result.setDate(result.getDate()+days);return result}
-      function eventsOn(day,country){return (holidayData?.holidays||[]).filter(h=>h.country===country&&h.date===iso(day)&&!excludedTypes.has(h.type))}
+      function eventsOn(day,country){return (holidayData?.holidays||[]).filter(h=>h.country===country&&h.date===iso(day))}
       function isWorkday(day,country){return day.getDay()!==0&&day.getDay()!==6&&eventsOn(day,country).length===0}
       function nextWorkday(day,country){let result=new Date(day);let guard=0;while(!isWorkday(result,country)&&guard++<370)result=shift(result,1);return guard<370?result:null}
       function addWorkdays(start,count,country){let result=new Date(start);for(let done=0;done<count;){result=shift(result,1);if(isWorkday(result,country))done++;if(done< count&&result.getFullYear()>start.getFullYear()+5)return null}return result}
       function addCalendarDays(start,count){return shift(start,count)}
       function pretty(date){return dateFmt.format(date)}
       function countValue(id){const value=Number($(id).value);return Number.isInteger(value)&&value>=0&&value<=365?value:null}
-      function specialNote(date,country){
-        const items=(holidayData?.holidays||[]).filter(h=>h.country===country&&h.date===iso(date));
-        const uncertain=items.filter(h=>['conditional','subject_to_confirmation','subject_to_change','announced_subject_to_religious_confirmation'].includes(h.status));
-        if(uncertain.length)return `Catatan: ${uncertain.map(h=>h.name).join(', ')} masih tentatif.`;
-        if(country==='Philippines'&&['2027-03-10','2027-05-17'].includes(iso(date)))return 'Catatan: tanggal Eid di Filipina belum diumumkan resmi, hasil mungkin perlu diperbarui.';
-        return '';
-      }
       function renderPacking(){
         const ready=parseDate($('readyDate').value),days=countValue('packingDays'),orderType=$('orderType').value;
         $('cutoffField').hidden=orderType==='preorder';
@@ -142,9 +135,6 @@
           if(!result){$(`service${n}Date`).textContent='Tidak dapat dihitung';$(`service${n}Meta`).textContent='Periksa tanggal dan database hari libur.';return}
           $(`service${n}Date`).textContent=country==='Philippines'?philippinesDateFmt.format(result):pretty(result);
           let meta=plan.mode==='calendar'?`${plan.days} hari kalender setelah tanggal Pickup Done.`:`${plan.days} hari kerja ${country} setelah Pickup Done; akhir pekan dan libur dilewati.`;
-          const note=specialNote(result,country);if(note)meta+=` ${note}`;
-          const uncertain=(holidayData?.holidays||[]).filter(h=>h.country===country&&['conditional','subject_to_confirmation','subject_to_change','announced_subject_to_religious_confirmation'].includes(h.status)&&h.date>iso(pickup)&&h.date<=iso(result));
-          if(uncertain.length&&!note)meta+=` Perhatian: kalender mengandung tanggal tentatif (${[...new Set(uncertain.map(h=>h.name))].join(', ')}).`;
           $(`service${n}Meta`).textContent=meta;
         });
       }
@@ -156,7 +146,7 @@
           if(!response.ok)throw new Error(`HTTP ${response.status}`);
           const data=await response.json();
           if(!data||!Array.isArray(data.holidays))throw new Error('Struktur database tidak sesuai.');
-          const valid=data.holidays.every(h=>h&&typeof h.country==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(h.date)&&typeof h.name==='string'&&typeof h.type==='string');
+          const valid=data.holidays.every(h=>h&&Object.keys(h).length===2&&typeof h.country==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(h.date));
           if(!valid)throw new Error('Ada entri hari libur dengan format tidak valid.');
           holidayData=data;
           status.textContent=`Database siap · ${data.holidays.length} entri`;status.className='data-status';
