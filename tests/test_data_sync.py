@@ -124,6 +124,14 @@ class FrontendConfigTests(unittest.TestCase):
                 self.assertIn(entry, block, f"{country} {name}")
         self.assertIn("{name:'5DD',days:5,mode:'workday',fiveDD:true}", block)
 
+    def test_preorder_toggle_replaces_order_type_select(self):
+        self.assertNotIn('orderType', self.HTML)
+        self.assertNotIn('Jenis order', self.HTML)
+        self.assertIn('<span>Is Preorder?</span>', self.HTML)
+        self.assertIn('id="isPreorder"', self.HTML)
+        self.assertIn('id="packingDays" type="number" min="0" max="365" value="1" inputmode="numeric" disabled', self.HTML)
+        self.assertIn("$('packingDays').disabled=!isPreorder", self.HTML)
+
     def test_earliest_box_present(self):
         self.assertIn("Earliest estimation date", self.HTML)
 
