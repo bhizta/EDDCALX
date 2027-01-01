@@ -134,7 +134,7 @@ class FrontendConfigTests(unittest.TestCase):
 
     def test_result_date_format_month_name_without_year(self):
         self.assertIn("new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric'})", self.HTML)
-        self.assertIn("new Intl.DateTimeFormat('id-ID',{day:'numeric',month:'long'})", self.HTML)
+        self.assertIn("new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long'})", self.HTML)
         self.assertNotIn('YEAR_FIRST', self.HTML)
         self.assertNotIn('`${dd}/${mm}/${yyyy}`', self.HTML)
 
