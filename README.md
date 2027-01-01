@@ -43,7 +43,7 @@ Ketentuan 5DD Malaysia: D0 adalah hari order bila order sebelum pukul 14.00 pada
 ## Format tanggal
 
 - Input tanggal diisi `DD/MM/YYYY` dan topeng ketik dipasang otomatis.
-- Hasil kalkulasi mengikuti format negara tujuan: Filipina `MM/DD/YYYY`, Taiwan `YYYY/MM/DD`, negara lain `DD/MM/YYYY`.
+- Hasil kalkulasi memakai nama bulan tanpa tahun: Filipina bulan dulu (`January 28`), negara lain tanggal dulu (`28 Januari`).
 
 ## Memperbarui data hari libur
 

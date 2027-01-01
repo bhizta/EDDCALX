@@ -74,7 +74,6 @@
       let holidayData = null;
       let fiveAfter2pm = false;
       const MONTH_FIRST = new Set(['Philippines']);
-      const YEAR_FIRST = new Set(['Taiwan']);
 
       function parseDisplayDate(value){
         const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(String(value||'').trim());
@@ -85,13 +84,11 @@
         return result;
       }
       function iso(date){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`}
+      const monthFirstFmt = new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric'});
+      const dayFirstFmt = new Intl.DateTimeFormat('id-ID',{day:'numeric',month:'long'});
       function formatDate(date, country){
-        const dd = String(date.getDate()).padStart(2,'0');
-        const mm = String(date.getMonth()+1).padStart(2,'0');
-        const yyyy = date.getFullYear();
-        if(MONTH_FIRST.has(country)) return `${mm}/${dd}/${yyyy}`;
-        if(YEAR_FIRST.has(country)) return `${yyyy}/${mm}/${dd}`;
-        return `${dd}/${mm}/${yyyy}`;
+        // Hasil tanpa tahun; Filipina bulan dulu (January 28), negara lain tanggal dulu (28 Januari).
+        return MONTH_FIRST.has(country) ? monthFirstFmt.format(date) : dayFirstFmt.format(date);
       }
       function shift(date,days){const result=new Date(date);result.setDate(result.getDate()+days);return result}
       function eventsOn(day,country){return (holidayData?.holidays||[]).filter(h=>h.country===country&&h.date===iso(day))}

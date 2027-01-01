@@ -132,6 +132,12 @@ class FrontendConfigTests(unittest.TestCase):
         self.assertIn('id="packingDays" type="number" min="0" max="365" value="1" inputmode="numeric" disabled', self.HTML)
         self.assertIn("$('packingDays').disabled=!isPreorder", self.HTML)
 
+    def test_result_date_format_month_name_without_year(self):
+        self.assertIn("new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric'})", self.HTML)
+        self.assertIn("new Intl.DateTimeFormat('id-ID',{day:'numeric',month:'long'})", self.HTML)
+        self.assertNotIn('YEAR_FIRST', self.HTML)
+        self.assertNotIn('`${dd}/${mm}/${yyyy}`', self.HTML)
+
     def test_earliest_box_present(self):
         self.assertIn("Earliest estimation date", self.HTML)
 
