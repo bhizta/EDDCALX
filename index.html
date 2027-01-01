@@ -10,8 +10,8 @@
     :root{color-scheme:dark;--ink:#f8f1ed;--muted:#b9aeb8;--bg:#171522;--panel:#242033;--line:rgba(255,231,218,.12);--coral:#ff8b70;--gold:#ffc477;--lav:#b7a4e8;--good:#95dfbf;--bad:#ffaaa0;--shadow:0 24px 70px rgba(6,5,16,.38)}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;background:radial-gradient(ellipse at 12% 0%,rgba(241,122,102,.2),transparent 36rem),radial-gradient(ellipse at 90% 10%,rgba(147,102,190,.19),transparent 38rem),linear-gradient(145deg,#171522,#211a2b 55%,#30202c);}
     .shell{max-width:1180px;margin:auto;padding:56px 28px 64px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px}.eyebrow{display:flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.17em;font-size:.72rem;font-weight:700;color:#ffba9f}.sun{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,#ffd081,#ff786f);box-shadow:0 0 18px #ff9478}.hero h1{font:800 clamp(2.35rem,5vw,4.2rem)/1.04 Manrope,sans-serif;letter-spacing:-.055em;margin:15px 0 12px}.hero h1 span{background:linear-gradient(100deg,#ff9d75,#ffc87e 55%,#d1a8dd);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{margin:0;color:var(--muted);font-size:1.03rem;max-width:580px;line-height:1.65}.badge{white-space:nowrap;display:flex;align-items:center;gap:9px;border:1px solid var(--line);background:rgba(255,255,255,.045);padding:11px 15px;border-radius:999px;color:#dfd5dc;font-size:.8rem}.badge i{width:7px;height:7px;background:var(--good);border-radius:50%;box-shadow:0 0 10px var(--good)}
-    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{position:relative;overflow:hidden;padding:27px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(150deg,rgba(44,37,58,.92),rgba(32,29,46,.95));box-shadow:var(--shadow);backdrop-filter:blur(18px)}.card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--coral),var(--gold),transparent);opacity:.82}.card.pickup:before{background:linear-gradient(90deg,transparent,#baa5ef,#ff9a8d,transparent)}.card-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:26px}.icon{width:45px;height:45px;flex:none;display:grid;place-items:center;border-radius:14px;color:#251925;background:linear-gradient(145deg,#ffd18c,#ff8d76);font-size:1.2rem}.pickup .icon{background:linear-gradient(145deg,#d2b7ff,#ff9f9a)}.step{font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;color:#c2adb7;font-weight:700;margin:1px 0 5px}.card h2{font:750 1.35rem Manrope,sans-serif;margin:0;letter-spacing:-.03em}.card-sub{color:var(--muted);font-size:.87rem;line-height:1.5;margin:6px 0 0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}label.field-label{display:block;margin:0 0 8px;color:#e5dbe0;font-size:.82rem;font-weight:600}.input-wrap{position:relative}input[type=date],input[type=number],select{width:100%;height:49px;padding:0 14px;border:1px solid rgba(255,231,218,.15);border-radius:12px;background:rgba(16,15,26,.64);color:var(--ink);font:500 .94rem 'DM Sans',sans-serif;outline:none;transition:border .2s,box-shadow .2s}input:focus,select:focus{border-color:#ffad8a;box-shadow:0 0 0 3px rgba(255,147,120,.13)}input[type=date]::-webkit-calendar-picker-indicator{appearance:none;opacity:0;width:28px;height:28px;cursor:pointer}input[type=date]{position:relative}input[type=date]::after{content:"";position:absolute;right:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);pointer-events:none;background-color:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Crect x=%273%27 y=%275%27 width=%2718%27 height=%2716%27 rx=%272%27/%3E%3Cpath d=%27M16 3v4M8 3v4M3 11h18%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Crect x=%273%27 y=%275%27 width=%2718%27 height=%2716%27 rx=%272%27/%3E%3Cpath d=%27M16 3v4M8 3v4M3 11h18%27/%3E%3C/svg%3E") center/contain no-repeat}input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-button{opacity:.7}select{appearance:none;cursor:pointer}select option{background:#252033}.select-wrap:after{content:'⌄';position:absolute;right:15px;top:11px;color:#d1c3d0;pointer-events:none;font-size:1.1rem}.hint{color:#9d929f;font-size:.73rem;line-height:1.5;margin:7px 1px 0}.check-row{display:flex;align-items:center;gap:11px;min-height:49px;padding:0 13px;border:1px solid rgba(255,231,218,.12);border-radius:12px;background:rgba(16,15,26,.4);cursor:pointer}.check-row:hover{border-color:rgba(255,174,140,.48)}.check-row input{width:17px;height:17px;margin:0;accent-color:#ff967a;cursor:pointer}.check-row span{font-size:.87rem;font-weight:600}.check-row small{display:block;color:var(--muted);font-size:.72rem;font-weight:400;margin-top:2px}.check-copy{display:flex;flex-direction:column}.result{margin-top:23px;min-height:111px;padding:17px 18px;border:1px solid rgba(255,164,128,.21);border-radius:16px;background:linear-gradient(110deg,rgba(255,139,112,.095),rgba(255,196,119,.035));display:flex;align-items:center;justify-content:space-between;gap:14px}.pickup .result{border-color:rgba(189,161,240,.23);background:linear-gradient(110deg,rgba(183,164,232,.1),rgba(255,153,143,.035))}.result-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#c6a7a5}.pickup .result-label{color:#c6b3e5}.result-date{font:800 clamp(1.35rem,2.5vw,1.8rem) Manrope,sans-serif;letter-spacing:-.04em;margin-top:6px}.result-meta{font-size:.75rem;color:var(--muted);margin-top:5px;line-height:1.45}.result-mark{width:42px;height:42px;flex:none;display:grid;place-items:center;border:1px solid rgba(255,191,136,.22);border-radius:50%;color:var(--gold);font-size:1.1rem}.pickup-results{display:grid;gap:12px;margin-top:23px}.pickup .result{margin-top:0}.service-result{min-height:98px}.pickup .result-mark{border-color:rgba(195,171,243,.27);color:#cbb6f1}.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;color:#a99eaa;font-size:.75rem}.data-status{display:flex;align-items:center;gap:7px}.data-status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--good)}.data-status.error{color:var(--bad)}.data-status.error:before{background:var(--bad)}.data-status.warn:before{background:var(--gold)}.fineprint{margin-top:29px;text-align:center;color:#968b99;font-size:.75rem;line-height:1.7}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);padding:12px 16px;border:1px solid rgba(255,150,130,.3);border-radius:12px;background:#302333;color:#ffe5da;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}
-    @media(max-width:780px){.shell{padding:38px 18px 48px}.hero{align-items:flex-start;flex-direction:column}.badge{order:-1}.grid{grid-template-columns:1fr;gap:16px}.card{padding:22px}.hero p{font-size:.94rem}}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{position:relative;overflow:hidden;padding:27px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(150deg,rgba(44,37,58,.92),rgba(32,29,46,.95));box-shadow:var(--shadow);backdrop-filter:blur(18px)}.card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--coral),var(--gold),transparent);opacity:.82}.card.pickup:before{background:linear-gradient(90deg,transparent,#baa5ef,#ff9a8d,transparent)}.card-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:26px}.icon{width:45px;height:45px;flex:none;display:grid;place-items:center;border-radius:14px;color:#251925;background:linear-gradient(145deg,#ffd18c,#ff8d76);font-size:1.2rem}.pickup .icon{background:linear-gradient(145deg,#d2b7ff,#ff9f9a)}.step{font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;color:#c2adb7;font-weight:700;margin:1px 0 5px}.card h2{font:750 1.35rem Manrope,sans-serif;margin:0;letter-spacing:-.03em}.card-sub{color:var(--muted);font-size:.87rem;line-height:1.5;margin:6px 0 0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}label.field-label{display:block;margin:0 0 8px;color:#e5dbe0;font-size:.82rem;font-weight:600}.input-wrap{position:relative}input.date-input,input[type=number],select{width:100%;height:49px;padding:0 14px;border:1px solid rgba(255,231,218,.15);border-radius:12px;background:rgba(16,15,26,.64);color:var(--ink);font:500 .94rem 'DM Sans',sans-serif;outline:none;transition:border .2s,box-shadow .2s}input:focus,select:focus{border-color:#ffad8a;box-shadow:0 0 0 3px rgba(255,147,120,.13)}input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-button{opacity:.7}select{appearance:none;cursor:pointer}select option{background:#252033}.select-wrap:after{content:'⌄';position:absolute;right:15px;top:11px;color:#d1c3d0;pointer-events:none;font-size:1.1rem}.hint{color:#9d929f;font-size:.73rem;line-height:1.5;margin:7px 1px 0}.check-row{display:flex;align-items:center;gap:11px;min-height:49px;padding:0 13px;border:1px solid rgba(255,231,218,.12);border-radius:12px;background:rgba(16,15,26,.4);cursor:pointer}.check-row:hover{border-color:rgba(255,174,140,.48)}.check-row input{width:17px;height:17px;margin:0;accent-color:#ff967a;cursor:pointer}.check-row span{font-size:.87rem;font-weight:600}.check-row small{display:block;color:var(--muted);font-size:.72rem;font-weight:400;margin-top:2px}.check-copy{display:flex;flex-direction:column}.result{margin-top:23px;min-height:111px;padding:17px 18px;border:1px solid rgba(255,164,128,.21);border-radius:16px;background:linear-gradient(110deg,rgba(255,139,112,.095),rgba(255,196,119,.035));display:flex;align-items:center;justify-content:space-between;gap:14px}.pickup .result{border-color:rgba(189,161,240,.23);background:linear-gradient(110deg,rgba(183,164,232,.1),rgba(255,153,143,.035))}.result-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#c6a7a5}.pickup .result-label{color:#c6b3e5}.result-date{font:800 clamp(1.35rem,2.5vw,1.8rem) Manrope,sans-serif;letter-spacing:-.04em;margin-top:6px}.result-meta{font-size:.75rem;color:var(--muted);margin-top:5px;line-height:1.45}.result-mark{width:42px;height:42px;flex:none;display:grid;place-items:center;border:1px solid rgba(255,191,136,.22);border-radius:50%;color:var(--gold);font-size:1.1rem}.pickup-results{display:grid;gap:12px;margin-top:23px}.pickup .result{margin-top:0}.service-result{min-height:98px}.pickup .result-mark{border-color:rgba(195,171,243,.27);color:#cbb6f1}.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;color:#a99eaa;font-size:.75rem}.data-status{display:flex;align-items:center;gap:7px}.data-status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--good)}.data-status.error{color:var(--bad)}.data-status.error:before{background:var(--bad)}.data-status.warn:before{background:var(--gold)}.fineprint{margin-top:29px;text-align:center;color:#968b99;font-size:.75rem;line-height:1.7}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);padding:12px 16px;border:1px solid rgba(255,150,130,.3);border-radius:12px;background:#302333;color:#ffe5da;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}
+    .service-item{display:grid;gap:8px}.earliest-box{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border:1px dashed rgba(255,231,218,.2);border-radius:12px;background:rgba(16,15,26,.35)}.earliest-label{font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#bda9b6}.earliest-date{font:700 .95rem Manrope,sans-serif;color:#f0e6ec;white-space:nowrap}.five-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:none}.check-mini{display:flex;align-items:center;gap:7px;padding:7px 10px;border:1px solid rgba(255,231,218,.16);border-radius:10px;background:rgba(16,15,26,.45);cursor:pointer;font-size:.76rem;font-weight:600;color:#e5dbe0;white-space:nowrap}.check-mini input{width:15px;height:15px;margin:0;accent-color:#ff967a;cursor:pointer}.sisa{font-size:.76rem;font-weight:700;color:#ffc477;border:1px solid rgba(255,191,136,.28);border-radius:999px;padding:6px 11px;white-space:nowrap}@media(max-width:520px){.five-side{align-items:flex-start}.result.service-result{flex-wrap:wrap}}@media(max-width:780px){.shell{padding:38px 18px 48px}.hero{align-items:flex-start;flex-direction:column}.badge{order:-1}.grid{grid-template-columns:1fr;gap:16px}.card{padding:22px}.hero p{font-size:.94rem}}
     @media(max-width:430px){.shell{padding:27px 13px 40px}.card{padding:19px;border-radius:19px}.fields{gap:12px}.field label.field-label{font-size:.77rem}.result{padding:15px}.result-mark{width:36px;height:36px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
   </style>
@@ -34,7 +34,7 @@
           <div><div class="step">01 · Origin · Indonesia</div><h2>Estimasi Packing</h2><p class="card-sub">Kapan pesanan siap dipacking dan dikirim?</p></div>
         </div>
         <div class="fields">
-          <div class="field"><label class="field-label" for="readyDate">Tanggal Ready</label><input id="readyDate" type="date" aria-describedby="readyHint"></div>
+          <div class="field"><label class="field-label" for="readyDate">Tanggal Ready</label><input id="readyDate" class="date-input" type="text" inputmode="numeric" autocomplete="off" placeholder="DD/MM/YYYY" maxlength="10" aria-describedby="readyHint"></div>
           <div class="field full"><label class="field-label" for="orderType">Jenis order</label><div class="select-wrap"><select id="orderType"><option value="regular">Order biasa</option><option value="preorder">Preorder</option></select></div></div>
           <div class="field"><label class="field-label" for="packingDays">X · Hari kerja preorder</label><input id="packingDays" type="number" min="0" max="365" value="1" inputmode="numeric"><div class="hint">Preorder mulai dihitung dari hari setelah Ready.</div></div>
           <div class="field" id="cutoffField"><label class="field-label">Waktu order biasa</label><label class="check-row" for="afterNoon"><input id="afterNoon" type="checkbox"><span class="check-copy"><span>After 12pm?</span><small>Order setelah 12.00 mulai hari kerja berikutnya.</small></span></label></div>
@@ -50,17 +50,10 @@
           <div><div class="step">02 · Destination · Calendar</div><h2>Estimasi Pickup Done</h2><p class="card-sub">Hitung estimasi berdasarkan kalender negara tujuan.</p></div>
         </div>
         <div class="fields">
-          <div class="field"><label class="field-label" for="pickupDate">Tanggal Pickup Done</label><input id="pickupDate" type="date"></div>
-          <div class="field"><label class="field-label" for="destination">Negara tujuan</label><div class="select-wrap"><select id="destination"><option value="Philippines">Filipina</option><option value="Singapore">Singapura</option><option value="Malaysia">Malaysia</option></select></div></div>
+          <div class="field"><label class="field-label" for="pickupDate">Tanggal Pickup Done</label><input id="pickupDate" class="date-input" type="text" inputmode="numeric" autocomplete="off" placeholder="DD/MM/YYYY" maxlength="10"></div>
+          <div class="field"><label class="field-label" for="destination">Negara tujuan</label><div class="select-wrap"><select id="destination"><option value="Philippines">Filipina</option><option value="Singapore">Singapura</option><option value="Malaysia">Malaysia</option><option value="Brazil">Brasil</option><option value="Thailand">Thailand</option><option value="Vietnam">Vietnam</option><option value="Cambodia">Kamboja</option><option value="Taiwan">Taiwan</option></select></div></div>
         </div>
-        <div class="pickup-results" aria-live="polite">
-          <div class="result service-result" id="service1">
-            <div><div class="result-label" id="service1Label">Estimasi layanan pertama</div><div class="result-date" id="service1Date">Pilih tanggal pickup</div><div class="result-meta" id="service1Meta">Hitungan dimulai dari hari setelah tanggal pickup.</div></div><div class="result-mark" aria-hidden="true">⌁</div>
-          </div>
-          <div class="result service-result" id="service2">
-            <div><div class="result-label" id="service2Label">Estimasi layanan kedua</div><div class="result-date" id="service2Date">Pilih tanggal pickup</div><div class="result-meta" id="service2Meta">Hitungan dimulai dari hari setelah tanggal pickup.</div></div><div class="result-mark" aria-hidden="true">⌁</div>
-          </div>
-        </div>
+        <div class="pickup-results" id="serviceList" aria-live="polite"></div>
       </article>
     </section>
 
@@ -74,70 +67,163 @@
       const $ = (id) => document.getElementById(id);
       const fields = ['readyDate','orderType','packingDays','afterNoon','pickupDate','destination'];
       let holidayData = null;
-      const excludedTypes = new Set(['special_working_day']);
-      const notYetDeclared = new Set(['date_not_yet_declared']);
-      const dateFmt = new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-      const philippinesDateFmt = new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric'});
+      let fiveAfter2pm = false;
+      const MONTH_FIRST = new Set(['Philippines']);
+      const YEAR_FIRST = new Set(['Taiwan']);
 
-      function parseDate(value){
-        if(!/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
-        const [y,m,d]=value.split('-').map(Number);
-        const result=new Date(y,m-1,d,12,0,0,0);
-        if(result.getFullYear()!==y||result.getMonth()!==m-1||result.getDate()!==d) return null;
+      function parseDisplayDate(value){
+        const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(String(value||'').trim());
+        if(!match) return null;
+        const day = Number(match[1]), month = Number(match[2]), year = Number(match[3]);
+        const result = new Date(year, month - 1, day, 12, 0, 0, 0);
+        if(result.getFullYear() !== year || result.getMonth() !== month - 1 || result.getDate() !== day) return null;
         return result;
       }
       function iso(date){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`}
+      function formatDate(date, country){
+        const dd = String(date.getDate()).padStart(2,'0');
+        const mm = String(date.getMonth()+1).padStart(2,'0');
+        const yyyy = date.getFullYear();
+        if(MONTH_FIRST.has(country)) return `${mm}/${dd}/${yyyy}`;
+        if(YEAR_FIRST.has(country)) return `${yyyy}/${mm}/${dd}`;
+        return `${dd}/${mm}/${yyyy}`;
+      }
       function shift(date,days){const result=new Date(date);result.setDate(result.getDate()+days);return result}
       function eventsOn(day,country){return (holidayData?.holidays||[]).filter(h=>h.country===country&&h.date===iso(day))}
       function isWorkday(day,country){return day.getDay()!==0&&day.getDay()!==6&&eventsOn(day,country).length===0}
-      function nextWorkday(day,country){let result=new Date(day);let guard=0;while(!isWorkday(result,country)&&guard++<370)result=shift(result,1);return guard<370?result:null}
-      function addWorkdays(start,count,country){let result=new Date(start);for(let done=0;done<count;){result=shift(result,1);if(isWorkday(result,country))done++;if(done< count&&result.getFullYear()>start.getFullYear()+5)return null}return result}
+      function nextWorkday(day,country){let result=new Date(day);let guard=0;while(!isWorkday(result,country)&&guard++<740)result=shift(result,1);return guard<740?result:null}
+      function addWorkdays(start,count,country){let result=new Date(start);let guard=0;for(let done=0;done<count;){result=shift(result,1);if(isWorkday(result,country))done++;if(done<count&&(++guard>4000||result.getFullYear()>start.getFullYear()+5))return null}return result}
       function addCalendarDays(start,count){return shift(start,count)}
-      function pretty(date){return dateFmt.format(date)}
       function countValue(id){const value=Number($(id).value);return Number.isInteger(value)&&value>=0&&value<=365?value:null}
+      function serviceDate(start,days,mode,country){return mode==='calendar'?addCalendarDays(start,days):addWorkdays(start,days,country)}
+      function workdaysBetween(fromDay,target,country){
+        if(!target||target<=fromDay) return 0;
+        let count=0, cursor=new Date(fromDay);
+        while(cursor<target){cursor=shift(cursor,1);if(isWorkday(cursor,country))count++}
+        return count;
+      }
+      function todayNoon(){const now=new Date();return new Date(now.getFullYear(),now.getMonth(),now.getDate(),12,0,0,0)}
+      function planModeLabel(plan){return plan.mode==='calendar'?'calendar days':'work days'}
+      function fiveDDD0(pickup, after2pm){
+        if(!after2pm && isWorkday(pickup,'Malaysia')) return new Date(pickup);
+        return nextWorkday(shift(pickup,1),'Malaysia');
+      }
+      function attachDateMask(id){
+        const input=$(id);
+        input.addEventListener('input',()=>{
+          const raw=input.value;
+          const digits=raw.replace(/\D/g,'').slice(0,8);
+          let formatted=digits;
+          if(digits.length>4) formatted=`${digits.slice(0,2)}/${digits.slice(2,4)}/${digits.slice(4)}`;
+          else if(digits.length>2) formatted=`${digits.slice(0,2)}/${digits.slice(2)}`;
+          if(raw.endsWith('/')&&(digits.length===2||digits.length===4)) formatted+='/';
+          if(formatted!==raw) input.value=formatted;
+        });
+      }
+
       function renderPacking(){
-        const ready=parseDate($('readyDate').value),days=countValue('packingDays'),orderType=$('orderType').value;
+        const readyRaw=$('readyDate').value.trim();
+        const ready=parseDisplayDate(readyRaw),days=countValue('packingDays'),orderType=$('orderType').value;
         $('cutoffField').hidden=orderType==='preorder';
         $('packingDays').disabled=orderType!=='preorder';
-        if(!ready){$('packingResult').textContent='Pilih tanggal ready';$('packingMeta').textContent='Tanggal hasil akan muncul di sini.';return}
+        if(!ready){
+          $('packingResult').textContent=readyRaw?'Format tanggal DD/MM/YYYY':'Pilih tanggal ready';
+          $('packingMeta').textContent=readyRaw?'Gunakan format DD/MM/YYYY, misalnya 04/01/2027.':'Tanggal hasil akan muncul di sini.';
+          return;
+        }
         if(orderType==='regular'){
           const start=$('afterNoon').checked?shift(ready,1):ready;
           const result=nextWorkday(start,'Indonesia');
           if(!result){$('packingResult').textContent='Hasil di luar cakupan';$('packingMeta').textContent='Periksa tanggal yang dipilih.';return}
-          $('packingResult').textContent=pretty(result);
+          $('packingResult').textContent=formatDate(result,'Indonesia');
           $('packingMeta').textContent=$('afterNoon').checked?'Order setelah pukul 12.00; mulai packing pada hari kerja berikutnya.':'Order sebelum pukul 12.00; packing pada hari yang sama jika hari kerja, atau hari kerja berikutnya jika libur/akhir pekan.';
           return;
         }
         if(days===null){$('packingResult').textContent='Periksa jumlah hari';$('packingMeta').textContent='Masukkan angka bulat antara 0 dan 365.';return}
         const result=addWorkdays(ready,days,'Indonesia');
         if(!result){$('packingResult').textContent='Hasil di luar cakupan';$('packingMeta').textContent='Perluas database hari libur untuk menghitung tanggal ini.';return}
-        $('packingResult').textContent=pretty(result);
+        $('packingResult').textContent=formatDate(result,'Indonesia');
         $('packingMeta').textContent=days===0?'0 hari kerja preorder: hasil sama dengan tanggal Ready.':`${days} hari kerja preorder setelah tanggal Ready; Sabtu, Minggu, dan libur Indonesia dilewati.`;
       }
+
       const servicePlans={
-        Philippines:[{name:'FBS',days:12,mode:'workday'},{name:'Standard',days:18,mode:'workday'}],
-        Malaysia:[{name:'FBS',days:7,mode:'calendar'},{name:'Standard',days:25,mode:'workday'}],
-        Singapore:[{name:'Standard',days:25,mode:'workday'},{name:'Doorstep',days:10,mode:'workday'}]
+        Philippines:[{name:'Standard International',min:9,max:18,mode:'workday'},{name:'FBS',min:4,max:12,mode:'workday'}],
+        Malaysia:[{name:'Standard International',min:9,max:25,mode:'workday'},{name:'FBS',min:1,max:7,mode:'calendar'},{name:'5DD',days:5,mode:'workday',fiveDD:true}],
+        Singapore:[{name:'Standard International',min:9,max:25,mode:'workday'},{name:'Doorstep Delivery',min:5,max:10,mode:'workday'}],
+        Brazil:[{name:'Standard International',min:30,max:50,mode:'calendar'}],
+        Thailand:[{name:'Standard International',min:7,max:15,mode:'calendar'}],
+        Vietnam:[{name:'Standard International',min:7,max:15,mode:'calendar'}],
+        Cambodia:[{name:'Standard International',min:7,max:15,mode:'calendar'}],
+        Taiwan:[{name:'Standard International',min:5,max:14,mode:'workday'}]
       };
-      function serviceDate(start,plan,country){
-        if(plan.mode==='calendar')return addCalendarDays(start,plan.days);
-        let result=new Date(start),done=0,guard=0;
-        while(done<plan.days&&guard++<2000){result=shift(result,1);if(isWorkday(result,country))done++}
-        return guard>=2000?null:result;
-      }
+
       function renderPickup(){
-        const pickup=parseDate($('pickupDate').value),country=$('destination').value,plans=servicePlans[country];
-        plans.forEach((plan,index)=>{
-          const n=index+1;
-          $(`service${n}Label`).textContent=`${plan.name} · ${plan.days} ${plan.mode==='calendar'?'calendar days':'work days'}`;
-          if(!pickup){$(`service${n}Date`).textContent='Pilih tanggal pickup';$(`service${n}Meta`).textContent='Hitungan dimulai dari hari setelah tanggal pickup.';return}
-          const result=serviceDate(pickup,plan,country);
-          if(!result){$(`service${n}Date`).textContent='Tidak dapat dihitung';$(`service${n}Meta`).textContent='Periksa tanggal dan database hari libur.';return}
-          $(`service${n}Date`).textContent=country==='Philippines'?philippinesDateFmt.format(result):pretty(result);
-          let meta=plan.mode==='calendar'?`${plan.days} hari kalender setelah tanggal Pickup Done.`:`${plan.days} hari kerja ${country} setelah Pickup Done; akhir pekan dan libur dilewati.`;
-          $(`service${n}Meta`).textContent=meta;
+        const pickupRaw=$('pickupDate').value.trim();
+        const pickup=parseDisplayDate(pickupRaw);
+        const country=$('destination').value;
+        const plans=servicePlans[country]||[];
+        const list=$('serviceList');
+        list.innerHTML='';
+        plans.forEach((plan)=>{
+          const isFive=!!plan.fiveDD;
+          const item=document.createElement('div');
+          item.className='service-item';
+          item.innerHTML=`
+            ${isFive?'':'<div class="earliest-box"><span class="earliest-label">Earliest estimation date</span><span class="earliest-date">—</span></div>'}
+            <div class="result service-result">
+              <div>
+                <div class="result-label"></div>
+                <div class="result-date">Pilih tanggal pickup</div>
+                <div class="result-meta">Masukkan tanggal pickup dengan format DD/MM/YYYY.</div>
+              </div>
+              ${isFive
+                ?'<div class="five-side"><label class="check-mini"><input type="checkbox"><span>Order setelah 2 pm</span></label><span class="sisa">Sisa —</span></div>'
+                :'<div class="result-mark" aria-hidden="true">⌁</div>'}
+            </div>`;
+          const label=item.querySelector('.result-label');
+          const dateEl=item.querySelector('.result-date');
+          const metaEl=item.querySelector('.result-meta');
+          const earliestEl=item.querySelector('.earliest-date');
+          label.textContent=isFive?'5DD · 5 work days':`${plan.name} · ${plan.min}–${plan.max} ${planModeLabel(plan)}`;
+          if(isFive){
+            const check=item.querySelector('.check-mini input');
+            check.checked=fiveAfter2pm;
+            check.addEventListener('change',()=>{fiveAfter2pm=check.checked;renderPickup()});
+          }
+          list.appendChild(item);
+          if(!pickup){
+            dateEl.textContent=pickupRaw?'Format tanggal DD/MM/YYYY':'Pilih tanggal pickup';
+            metaEl.textContent=pickupRaw?'Gunakan format DD/MM/YYYY, misalnya 04/01/2027.':'Hitungan dimulai dari hari setelah tanggal pickup.';
+            if(earliestEl) earliestEl.textContent='—';
+            return;
+          }
+          if(isFive){
+            const d0=fiveDDD0(pickup,fiveAfter2pm);
+            const d5=d0?addWorkdays(d0,5,'Malaysia'):null;
+            if(!d0||!d5){dateEl.textContent='Tidak dapat dihitung';metaEl.textContent='Periksa tanggal dan database hari libur.';return}
+            dateEl.textContent=formatDate(d5,'Malaysia');
+            metaEl.textContent=`D0 = ${formatDate(d0,'Malaysia')} — ${fiveAfter2pm?'order setelah 2 pm, atau hari order nonkerja: pengiriman hari kerja berikutnya':'order sebelum 2 pm pada hari kerja: dikirim hari yang sama'}. D5 = 5 hari kerja setelah D0 memakai kalender Malaysia.`;
+            const sisaEl=item.querySelector('.sisa');
+            const today=todayNoon();
+            let sisa=0;
+            if(today<=d5){
+              const base=today>d0?today:d0;
+              sisa=workdaysBetween(base,d5,'Malaysia');
+            }
+            sisaEl.textContent=(today>d5&&sisa===0)?'D5 sudah tercapai':`Sisa ${sisa} hari kerja menuju D5`;
+            return;
+          }
+          const earliest=serviceDate(pickup,plan.min,plan.mode,country);
+          const latest=serviceDate(pickup,plan.max,plan.mode,country);
+          if(!earliest||!latest){dateEl.textContent='Tidak dapat dihitung';metaEl.textContent='Periksa tanggal dan database hari libur.';return}
+          earliestEl.textContent=formatDate(earliest,country);
+          dateEl.textContent=formatDate(latest,country);
+          metaEl.textContent=plan.mode==='calendar'
+            ?`${plan.min}–${plan.max} hari kalender setelah tanggal Pickup Done.`
+            :`${plan.min}–${plan.max} hari kerja ${country} setelah Pickup Done; akhir pekan dan libur dilewati.`;
         });
       }
+
       function render(){renderPacking();renderPickup()}
       async function loadDatabase(){
         const status=$('dataStatus');
@@ -153,14 +239,16 @@
           render();
         }catch(error){
           holidayData=null;status.textContent='Database gagal dimuat';status.className='data-status error';
-          $('packingResult').textContent='Database belum tersedia';$('service1Date').textContent='Database belum tersedia';$('service2Date').textContent='Database belum tersedia';
+          $('packingResult').textContent='Database belum tersedia';
+          $('serviceList').innerHTML='<div class="result service-result"><div><div class="result-date">Database belum tersedia</div><div class="result-meta">Kalkulasi hari kerja dinonaktifkan sampai database berhasil dimuat.</div></div></div>';
           $('packingMeta').textContent='Jalankan halaman melalui server lokal dan pastikan public-holidays.json berada di folder yang sama.';
-          $('service1Meta').textContent='Kalkulasi hari kerja dinonaktifkan sampai database berhasil dimuat.';$('service2Meta').textContent='Kalkulasi hari kerja dinonaktifkan sampai database berhasil dimuat.';
           const toast=$('toast');toast.textContent=`Tidak dapat memuat kalender: ${error.message}`;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),4500);
         }
       }
       fields.forEach(id=>$(id).addEventListener('input',render));
       $('destination').addEventListener('change',render);
+      attachDateMask('readyDate');
+      attachDateMask('pickupDate');
       loadDatabase();
     })();
   </script>

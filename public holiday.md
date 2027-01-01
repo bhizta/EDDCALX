@@ -16,18 +16,26 @@ Isi bagian negara di file ini harus sama persis dengan data JSON. Jika company m
 
 | Negara | Entri | 2026 | 2027 | Sumber operasional |
 | --- | ---: | ---: | ---: | --- |
-| Brazil | 12 | 0 | 12 | Kalender company 2027 |
-| Cambodia | 15 | 0 | 15 | Kalender company 2027 |
+| Brazil | 15 | 3 | 12 | Kalender company 2026 dan 2027 |
+| Cambodia | 16 | 1 | 15 | Kalender company 2026 dan 2027 |
 | Indonesia | 18 | 1 | 17 | Kalender company 2027; SKB 3 Menteri 2026 |
 | Malaysia | 17 | 1 | 16 | Kalender company 2027 (gabungan Malay & Brunei); kalender federal Malaysia 2026 |
 | Philippines | 19 | 4 | 15 | Kalender company (screenshot) 2026 dan 2027 |
 | Singapore | 16 | 1 | 15 | Kalender company 2027; MOM 2026 |
-| Taiwan | 9 | 0 | 9 | Kalender company 2027 |
-| Thailand | 18 | 0 | 18 | Kalender company 2027 |
+| Taiwan | 10 | 1 | 9 | Kalender company 2026 dan 2027 |
+| Thailand | 20 | 2 | 18 | Kalender company 2026 dan 2027 |
 | Vietnam | 7 | 0 | 7 | Kalender company 2027 |
-| **Total** | **131** | **7** | **124** | |
+| **Total** | **138** | **14** | **124** | |
 
 ## Brazil
+
+### 2026
+
+- 2026-12-24 — Libur Desember 2026 (company)
+- 2026-12-25 — Libur Desember 2026 (company)
+- 2026-12-31 — Libur Desember 2026 (company)
+
+Catatan 2026: tiga tanggal dari kalender company; bukan daftar libur nasional Brasil.
 
 ### 2027
 
@@ -44,9 +52,15 @@ Isi bagian negara di file ini harus sama persis dengan data JSON. Jika company m
 - 2027-11-15 — Republic Proclamation Day
 - 2027-12-25 — Christmas Day
 
-Catatan: seluruh entri 2027 berasal dari kalender company; tidak ada data 2026 di JSON untuk Brazil.
+Catatan: seluruh entri 2027 berasal dari kalender company.
 
 ## Cambodia
+
+### 2026
+
+- 2026-12-29 — Libur Desember 2026 (company)
+
+Catatan 2026: tanggal dari kalender company; bukan daftar libur nasional Kamboja.
 
 ### 2027
 
@@ -66,7 +80,7 @@ Catatan: seluruh entri 2027 berasal dari kalender company; tidak ada data 2026 d
 - 2027-11-09 — Independence Day
 - 2027-12-29 — Peace Day
 
-Catatan: seluruh entri 2027 berasal dari kalender company; tidak ada data 2026 di JSON untuk Cambodia.
+Catatan: seluruh entri 2027 berasal dari kalender company.
 
 ## Indonesia
 
@@ -186,6 +200,10 @@ Catatan 2027: sejumlah label di kalender company bukan libur resmi Singapura. Da
 
 ## Taiwan
 
+### 2026
+
+- 2026-12-25 — Libur Desember 2026 (company)
+
 ### 2027
 
 - 2027-01-01 — New Year
@@ -201,6 +219,11 @@ Catatan 2027: sejumlah label di kalender company bukan libur resmi Singapura. Da
 Catatan 2027: tanggal Labour Day ditulis 2027-04-30 sesuai kalender company, meskipun umumnya Labour Day jatuh 1 Mei.
 
 ## Thailand
+
+### 2026
+
+- 2026-12-07 — Libur Desember 2026 (company)
+- 2026-12-31 — Libur Desember 2026 (company)
 
 ### 2027
 

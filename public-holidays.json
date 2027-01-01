@@ -1,8 +1,20 @@
 {
   "holidays": [
     {
+      "country": "Thailand",
+      "date": "2026-12-07"
+    },
+    {
+      "country": "Brazil",
+      "date": "2026-12-24"
+    },
+    {
       "country": "Philippines",
       "date": "2026-12-24"
+    },
+    {
+      "country": "Brazil",
+      "date": "2026-12-25"
     },
     {
       "country": "Indonesia",
@@ -21,11 +33,27 @@
       "date": "2026-12-25"
     },
     {
+      "country": "Taiwan",
+      "date": "2026-12-25"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-29"
+    },
+    {
       "country": "Philippines",
       "date": "2026-12-30"
     },
     {
+      "country": "Brazil",
+      "date": "2026-12-31"
+    },
+    {
       "country": "Philippines",
+      "date": "2026-12-31"
+    },
+    {
+      "country": "Thailand",
       "date": "2026-12-31"
     },
     {

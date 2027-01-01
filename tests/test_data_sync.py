@@ -61,9 +61,24 @@ class MarkdownJsonSyncTests(unittest.TestCase):
         entries, _ = parse_operational_markdown(MARKDOWN)
         counts = Counter(country for country, _ in entries)
         self.assertEqual(counts["Philippines"], 19)
+        self.assertEqual(counts["Thailand"], 20)
+        self.assertEqual(counts["Brazil"], 15)
+        self.assertEqual(counts["Taiwan"], 10)
+        self.assertEqual(counts["Cambodia"], 16)
+        self.assertEqual(counts["Vietnam"], 7)
         self.assertEqual(sum(1 for country, date in entries if country == "Philippines" and date.startswith("2027-")), 15)
         self.assertEqual(sum(1 for _, date in entries if date.startswith("2027-")), 124)
-        self.assertEqual(sum(1 for _, date in entries if date.startswith("2026-")), 7)
+        self.assertEqual(sum(1 for _, date in entries if date.startswith("2026-")), 14)
+
+    def test_summary_table_matches_entries(self):
+        import re as _re
+        rows = _re.findall(r"^\| ([A-Za-z]+) \| (\d+) \| (\d+) \| (\d+) \|", MARKDOWN, _re.M)
+        self.assertTrue(rows, "tabel Ringkasan tidak ditemukan")
+        entries, _ = parse_operational_markdown(MARKDOWN)
+        for country, total, y2026, y2027 in rows:
+            self.assertEqual(int(total), sum(1 for c, _ in entries if c == country), country)
+            self.assertEqual(int(y2026), sum(1 for c, d in entries if c == country and d.startswith("2026-")), country)
+            self.assertEqual(int(y2027), sum(1 for c, d in entries if c == country and d.startswith("2027-")), country)
 
     def test_philippines_uses_company_dates_not_official_reference(self):
         company = {
@@ -73,6 +88,36 @@ class MarkdownJsonSyncTests(unittest.TestCase):
         }
         actual = {row["date"] for row in DATA["holidays"] if row["country"] == "Philippines" and row["date"].startswith("2027-")}
         self.assertEqual(actual, company)
+
+
+class FrontendConfigTests(unittest.TestCase):
+    HTML = (ROOT / "index.html").read_text()
+
+    def test_all_destinations_present_in_select(self):
+        for country in ("Philippines", "Singapore", "Malaysia", "Brazil", "Thailand", "Vietnam", "Cambodia", "Taiwan"):
+            self.assertIn(f'value="{country}"', self.HTML)
+
+    def test_date_inputs_use_text_mask(self):
+        self.assertNotIn('type="date"', self.HTML)
+        self.assertEqual(self.HTML.count('placeholder="DD/MM/YYYY"'), 2)
+
+    def test_service_plans_match_python_mirror(self):
+        from test_calculator import SERVICE_PLANS
+        block = self.HTML.split("const servicePlans={", 1)[1].split("};", 1)[0]
+        for country, plans in SERVICE_PLANS.items():
+            self.assertIn(f"{country}:[", block, country)
+            for name, low, high, mode in plans:
+                if name == "5DD":
+                    continue
+                entry = f"{{name:'{name}',min:{low},max:{high},mode:'{mode}'}}"
+                self.assertIn(entry, block, f"{country} {name}")
+        self.assertIn("{name:'5DD',days:5,mode:'workday',fiveDD:true}", block)
+
+    def test_earliest_box_present(self):
+        self.assertIn("Earliest estimation date", self.HTML)
+
+    def test_five_dd_checkbox_label(self):
+        self.assertIn("Order setelah 2 pm", self.HTML)
 
 
 if __name__ == "__main__":
