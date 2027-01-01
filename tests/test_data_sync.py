@@ -98,8 +98,19 @@ class FrontendConfigTests(unittest.TestCase):
             self.assertIn(f'value="{country}"', self.HTML)
 
     def test_date_inputs_use_text_mask(self):
-        self.assertNotIn('type="date"', self.HTML)
         self.assertEqual(self.HTML.count('placeholder="DD/MM/YYYY"'), 2)
+        self.assertNotIn('class="date-input" type="date"', self.HTML)
+
+    def test_date_inputs_keep_manual_typing_support(self):
+        self.assertIn('inputmode="numeric"', self.HTML)
+        self.assertIn('maxlength="10"', self.HTML)
+        self.assertEqual(self.HTML.count("attachDateMask("), 3)  # 1 definisi + 2 pemanggilan
+
+    def test_calendar_buttons_present_for_both_date_fields(self):
+        for field in ("readyDate", "pickupDate"):
+            self.assertIn(f'data-for="{field}"', self.HTML)
+            self.assertIn(f'id="{field}Picker"', self.HTML)
+        self.assertIn("native.showPicker", self.HTML)
 
     def test_service_plans_match_python_mirror(self):
         from test_calculator import SERVICE_PLANS
