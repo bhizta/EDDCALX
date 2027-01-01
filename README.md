@@ -15,10 +15,17 @@ Lalu buka <http://localhost:8000>.
 ## File utama
 
 - `index.html` — antarmuka dan logika kalkulator.
-- `public-holidays.json` — database hari libur; penambahan tanggal dilakukan di sini tanpa mengubah HTML.
-- `public holiday.md` — catatan sumber dan kalender dalam format Markdown.
+- `public-holidays.json` — database hari libur yang dipakai aplikasi. Setiap entri hanya berisi dua field: `country` dan `date` (`YYYY-MM-DD`).
+- `public holiday.md` — daftar operasional per negara; isinya harus sama persis dengan JSON. Ada ringkasan, catatan sumber, dan konvensi format di dalamnya.
+- `publicHolidayPH.md` — referensi resmi Filipina 2027 (Proclamation No. 1427) yang **tidak** dipakai JSON.
 
-Untuk memperbarui database, tambahkan entri ke array `holidays` pada JSON. Gunakan tanggal `YYYY-MM-DD`, isi negara/cakupan/jenis/status, dan sertakan sumber. Pastikan JSON tetap valid.
+## Memperbarui data hari libur
+
+1. Perbarui daftar negara terkait di `public holiday.md`, di subbagian `### 2027` atau `### 2026`, dengan format `- YYYY-MM-DD — Nama` dan urut tanggal menaik.
+2. Perbarui `public-holidays.json` dengan pasangan `country` dan `date` yang sama. Nilai `country` harus sama dengan judul bagian di Markdown.
+3. Perbarui tabel Ringkasan di `public holiday.md` bila jumlah entri berubah.
+4. Jalankan `python -m unittest discover -s tests -v`; `tests/test_data_sync.py` gagal jika Markdown dan JSON berbeda.
+5. Commit dan push ke `main` agar GitHub Actions menerbitkan ulang GitHub Pages.
 
 ## GitHub Pages
 
