@@ -125,6 +125,10 @@
       "date": "2027-02-22"
     },
     {
+      "country": "Philippines",
+      "date": "2027-02-27"
+    },
+    {
       "country": "Singapore",
       "date": "2027-02-27"
     },
@@ -149,6 +153,10 @@
       "date": "2027-03-10"
     },
     {
+      "country": "Philippines",
+      "date": "2027-03-10"
+    },
+    {
       "country": "Singapore",
       "date": "2027-03-10"
     },
@@ -161,12 +169,12 @@
       "date": "2027-03-11"
     },
     {
-      "country": "Singapore",
+      "country": "Philippines",
       "date": "2027-03-11"
     },
     {
-      "country": "Philippines",
-      "date": "2027-03-25"
+      "country": "Singapore",
+      "date": "2027-03-11"
     },
     {
       "country": "Brazil",
@@ -177,24 +185,12 @@
       "date": "2027-03-26"
     },
     {
-      "country": "Philippines",
-      "date": "2027-03-26"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-03-27"
-    },
-    {
       "country": "Taiwan",
       "date": "2027-04-05"
     },
     {
       "country": "Thailand",
       "date": "2027-04-06"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-04-09"
     },
     {
       "country": "Thailand",
@@ -289,6 +285,10 @@
       "date": "2027-05-17"
     },
     {
+      "country": "Philippines",
+      "date": "2027-05-17"
+    },
+    {
       "country": "Singapore",
       "date": "2027-05-17"
     },
@@ -302,6 +302,10 @@
     },
     {
       "country": "Malaysia",
+      "date": "2027-05-20"
+    },
+    {
+      "country": "Philippines",
       "date": "2027-05-20"
     },
     {
@@ -333,11 +337,19 @@
       "date": "2027-06-06"
     },
     {
+      "country": "Philippines",
+      "date": "2027-06-06"
+    },
+    {
       "country": "Singapore",
       "date": "2027-06-06"
     },
     {
       "country": "Malaysia",
+      "date": "2027-06-07"
+    },
+    {
+      "country": "Philippines",
       "date": "2027-06-07"
     },
     {
@@ -347,10 +359,6 @@
     {
       "country": "Taiwan",
       "date": "2027-06-09"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-06-12"
     },
     {
       "country": "Cambodia",
@@ -377,6 +385,10 @@
       "date": "2027-08-15"
     },
     {
+      "country": "Philippines",
+      "date": "2027-08-15"
+    },
+    {
       "country": "Singapore",
       "date": "2027-08-15"
     },
@@ -385,15 +397,11 @@
       "date": "2027-08-17"
     },
     {
-      "country": "Philippines",
-      "date": "2027-08-21"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-08-30"
-    },
-    {
       "country": "Malaysia",
+      "date": "2027-08-31"
+    },
+    {
+      "country": "Philippines",
       "date": "2027-08-31"
     },
     {
@@ -414,6 +422,10 @@
     },
     {
       "country": "Malaysia",
+      "date": "2027-09-16"
+    },
+    {
+      "country": "Philippines",
       "date": "2027-09-16"
     },
     {
@@ -449,6 +461,10 @@
       "date": "2027-10-28"
     },
     {
+      "country": "Philippines",
+      "date": "2027-10-28"
+    },
+    {
       "country": "Singapore",
       "date": "2027-10-28"
     },
@@ -457,15 +473,7 @@
       "date": "2027-10-29"
     },
     {
-      "country": "Philippines",
-      "date": "2027-11-01"
-    },
-    {
       "country": "Brazil",
-      "date": "2027-11-02"
-    },
-    {
-      "country": "Philippines",
       "date": "2027-11-02"
     },
     {
@@ -477,24 +485,12 @@
       "date": "2027-11-15"
     },
     {
-      "country": "Philippines",
-      "date": "2027-11-30"
-    },
-    {
       "country": "Thailand",
       "date": "2027-12-06"
     },
     {
-      "country": "Philippines",
-      "date": "2027-12-08"
-    },
-    {
       "country": "Thailand",
       "date": "2027-12-10"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-12-24"
     },
     {
       "country": "Brazil",
@@ -523,14 +519,6 @@
     {
       "country": "Cambodia",
       "date": "2027-12-29"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-12-30"
-    },
-    {
-      "country": "Philippines",
-      "date": "2027-12-31"
     },
     {
       "country": "Thailand",

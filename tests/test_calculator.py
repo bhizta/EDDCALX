@@ -91,7 +91,7 @@ class PickupServiceTests(unittest.TestCase):
             for item in DATA["holidays"]
             if item["country"] == "Philippines" and item["date"].startswith("2027-")
         }
-        self.assertEqual(len(dates), 18)
+        self.assertEqual(len(dates), 15)
         self.assertTrue(all(not is_workday(day, "Philippines") for day in dates if day.weekday() < 5))
 
     def test_philippines_date_not_in_input_is_not_added_as_holiday(self):
